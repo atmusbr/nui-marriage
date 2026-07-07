@@ -5,8 +5,8 @@ import { useNuiEvent } from "@composables/useNuiEvent";
 // Imagens entregues em runtime (dropadas em dist/images/, padrão do hud) — não
 // são empacotadas pelo Vite. `BASE_URL` resolve nos dois ambientes: dev = "/"
 // (Vite serve public/ na raiz → /images/), prod = "./" (relativo ao script).
-const acceptImage = `${import.meta.env.BASE_URL}images/accept.png`;
-const rejectImage = `${import.meta.env.BASE_URL}images/reject.png`;
+const acceptImage = `${import.meta.env.BASE_URL}images/accept.webp`;
+const rejectImage = `${import.meta.env.BASE_URL}images/reject.webp`;
 
 const display = ref(false);
 const type = ref("accept");
