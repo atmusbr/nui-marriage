@@ -13,8 +13,8 @@
 import isBrowser from "@utils/isBrowser";
 
 if (import.meta.env.DEV && isBrowser()) {
-  const BACKGROUND_URL = "https://atmusbr.github.io/background-blur.jpg";
-  const FAVICON_URL = "https://atmusbr.github.io/favicon.png";
+  const BACKGROUND_URL = "https://cdn.atmus.dev.br/background-blur.jpg";
+  const FAVICON_URL = "https://cdn.atmus.dev.br/favicon.png";
 
   // 1) Stub do resource name (não usado por esta NUI, mas mantém paridade).
   if (typeof window.GetParentResourceName !== "function") {
